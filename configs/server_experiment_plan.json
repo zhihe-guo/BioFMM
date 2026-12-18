@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "status": "prepared_not_launched",
+  "dataset": "artifacts/data/md22_ala3_pilot.npz",
+  "dataset_sha256": "885249e01e2e8f55896b2695cd73f1c00b98c216bfca4f5dd9d465203ce603a5",
+  "variants": ["local", "hard", "smooth_mac", "soft_support"],
+  "device": "cuda",
+  "channels": 16,
+  "p": 3,
+  "lr": 0.001,
+  "precision": "float64",
+  "batch_size": 1,
+  "seed": 1729,
+  "confirmation_seeds": [1729, 1730, 1731],
+  "output_root": "artifacts/server",
+  "phases": {
+    "p0": {"steps": 60, "discard_steps": 10, "validation_frames": 4, "max_seconds": 900},
+    "p1": {"steps": 2000, "validation_frames": 16, "max_seconds": 7200}
+  },
+  "forecast": {"step_quantile": 0.95, "multiplier": 1.2, "fixed_overhead_seconds": 120},
+  "proposed_budgets_gpu_hours": {"p0": 1, "p1": 8, "p1_retry_reserve": 2, "formal_training": 72, "nve_initial": 8},
+  "budget_semantics": "Planning envelopes, not prepaid resources or a launch authorization; max-seconds is a cooperative training cap, not a process watchdog.",
+  "later_phases": {
+    "formal_training": "requires resume/RNG state, periodic full validation, best checkpoint, hierarchy metadata and expanded frozen split",
+    "trained_nve": "requires checkpoint-backed ASE calculator, force inference timing and event logging",
+    "scaling": "requires exact weighted near-pair coalescing, sparse local neighbor list and true graph batching"
+  }
+}
