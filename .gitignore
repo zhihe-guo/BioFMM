@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env*
+.venv/
+artifacts/
+checkpoints/
+inputs/
+handoff/
+*.pt
+*.npz
+*.pem
+*.key
+*.log

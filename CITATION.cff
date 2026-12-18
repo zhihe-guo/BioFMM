@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying study if you use BioFMM."
+title: "BioFMM"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Guo
+    given-names: Zhihe
+license: Apache-2.0
