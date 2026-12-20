@@ -1,6 +1,6 @@
 # BioFMM
 
-Research code and derived data for *A Hierarchical Multipole Method for Continuously Differentiable Forces in Machine-Learned Interatomic Potentials* by Zhihe Guo.
+Research code and derived data for *Learning Continuously Differentiable Forces in Interatomic Potentials with Hierarchical Multipole* by Zhihe Guo.
 
 The implementation uses overlapping supports and complementary near- and far-field weights in a hierarchical multipole calculation. The regularity result assumes smooth sources and kernels, a fixed geometric template and a nondegenerate coordinate frame. The implementation does not establish a speed advantage over direct summation at the tested sizes.
 
